@@ -1,0 +1,8 @@
+{
+    "versionCode":  8,
+    "versionName":  "1.7",
+    "apk":  "shoucangjia-1.7.apk",
+    "size":  55855534,
+    "sha256":  "37b36d11f3972be833fd5d1ba68de3b33574936a25b8bd06e8c8a78ca40438d2",
+    "notes":  "首页改成双列大图，可切回列表\n新增整理页，一条一条选分类\n搜索会高亮命中的词，并注明出处\n支持在应用内更新"
+}
